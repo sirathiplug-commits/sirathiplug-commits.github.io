@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Sirathee
+# 👋 Hello, I'm Sirathi
 
 ## นายสิรธีร์ โสมณวัฒน์
 
@@ -42,10 +42,11 @@
 
 ## 📂 Featured Projects
 
-- 🌐 Personal Portfolio
-- 📊 Customer Management System
-- 🛒 Online Shopping Website
-- 📁 Database Management Project
+ดูทั้งหมดได้ที่ https://sirathiplug-commits.github.io
+
+- 🎓 [เว็บรับสมัครนิสิต MBS](https://mbs2.msu.ac.th/mbs_admission/)
+- 🛠 ระบบแจ้งซ่อมผ่าน LINE OA (ทำร่วมกับอนพัช จันทร์จำนงค์)
+- 🪑 [JatToe](https://jattoe.com) เว็บออกแบบโต๊ะคอมและห้องแบบ 3D (ทำร่วมกับอนพัช จันทร์จำนงค์)
 
 ---
 
