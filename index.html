@@ -7,103 +7,82 @@
 <meta name="description" content="พอร์ตโฟลิโอของสิรธีร์ โสมณวัฒน์ นักศึกษาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม สนใจฝึกงานด้านพัฒนาเว็บ">
 <meta property="og:title" content="สิรธีร์ โสมณวัฒน์ | พอร์ตโฟลิโอสมัครฝึกงาน">
 <meta property="og:description" content="นักศึกษาคอมพิวเตอร์ธุรกิจ สนใจฝึกงานด้านพัฒนาเว็บ">
-<meta property="og:image" content="https://68010974020-prog.github.io/images/hero-welcome.jpg">
+<meta property="og:image" content="https://68010974020-prog.github.io/images/mbs-admission.jpg">
 <meta property="og:url" content="https://68010974020-prog.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#f3f5f4; --surface:#fff; --ink:#17211c; --muted:#55635b;
-  --line:#d5ddd8; --green:#24603f; --green-dark:#184a2f; --night:#15131f;
-}
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#131a26;--muted:#545f70;--line:#d5dbe5;--blue:#1c55b8;--blue-dark:#143f8c}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.75 Anuphan,"Noto Sans Thai","Leelawadee UI",sans-serif}
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,dl,dd{margin:0}
 ul{padding:0;list-style:none}
 h1,h2,h3{line-height:1.35;text-wrap:balance}
-h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:600}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:600}
 h3{font-size:1.25rem;font-weight:600}
-a{color:var(--green);text-underline-offset:.25em}
-a:hover{color:var(--green-dark)}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:4px}
+a{color:var(--blue);text-underline-offset:.25em}
+a:hover{color:var(--blue-dark)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 section{padding-block:clamp(56px,8vw,96px)}
-.nb{white-space:nowrap}
-.muted{color:var(--muted)}
+.tech{color:var(--muted);font-size:.95rem}
 
 header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
 header a{color:var(--ink);text-decoration:none;white-space:nowrap}
-header a:hover{color:var(--green)}
+header a:hover{color:var(--blue)}
 .name{font-weight:600}
-nav{display:flex;gap:clamp(14px,3vw,28px)}
+nav{display:flex;gap:clamp(16px,3vw,28px)}
 nav a{padding-block:10px}
 
-.hero{padding-block:clamp(32px,5vw,64px)}
-.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center}
-.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:700;line-height:1.25}
-.hero .lead{margin-top:16px;font-size:1.2rem;max-width:32em}
+.hero .wrap{display:grid;grid-template-columns:1fr 340px;gap:clamp(32px,7vw,96px);align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.2rem);font-weight:700;line-height:1.25}
+.hero .lead{margin-top:18px;font-size:1.25rem;max-width:30em}
+.hero .who{margin-top:12px;color:var(--muted)}
+.hero img{width:100%;border-radius:14px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-block;padding:10px 22px;border:1.5px solid var(--green);border-radius:8px;font-weight:500;text-decoration:none}
-.btn.main{background:var(--green);color:#fff}
-.btn.main:hover{background:var(--green-dark);color:#fff}
-figcaption{font-size:.925rem;color:var(--muted);margin-top:8px}
-figure{margin:0}
-.hero figcaption{text-align:center}
+.btn{display:inline-block;padding:10px 22px;border:1.5px solid var(--blue);border-radius:8px;font-weight:500;text-decoration:none}
+.btn.main{background:var(--blue);color:#fff}
+.btn.main:hover{background:var(--blue-dark)}
 
-.feature{background:var(--night);color:#f1eff8}
-.feature a:not(.btn){color:#c9b8ff}
-.feature .top{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
-.feature p{margin-top:16px;color:#cfcbdc}
-.feature .btn{border-color:#c9b8ff;color:#f1eff8}
-.feature .btn.main{background:#c9b8ff;color:var(--night)}
-.feature .btn:hover{background:#e0d6ff;color:var(--night)}
-.feature :focus-visible{outline-color:#c9b8ff}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;padding-top:28px;border-top:1px solid #3a364c}
-.facts dt{font-weight:600}
-.facts dd{color:#cfcbdc}
+.skills{background:var(--surface);border-block:1px solid var(--line)}
+.skill{display:grid;grid-template-columns:1fr 1.5fr;gap:12px clamp(24px,5vw,64px);padding-block:32px;border-bottom:1px solid var(--line)}
+.skill:last-child{border:0;padding-bottom:0}
+.skill h3{font-size:clamp(1.35rem,2.4vw,1.7rem)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tools li{padding:3px 13px;border-radius:6px;background:#e4ecf9;color:#143f8c;font-weight:500}
+.used{color:var(--muted)}
 
-.works{display:grid;gap:clamp(48px,7vw,80px);margin-top:40px}
-.work{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
-.work p{margin-top:10px;max-width:34em}
-.work .tech{color:var(--muted);font-size:.95rem}
-.pair{display:grid;grid-template-columns:1fr 1fr}
-.mails{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mails img{border-radius:8px}
-.mails img:first-child{grid-column:1/-1}
+.lead-works{display:grid;grid-template-columns:1fr 1fr;gap:40px 32px;margin-top:36px}
+.lead-works h3{font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px;margin-top:28px}
+article img{width:100%;aspect-ratio:8/5;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);margin-bottom:16px}
+article img.room{object-fit:contain;object-position:center;background:#15131f}
+article p{margin-top:8px}
+.sub{margin-top:72px;font-size:1.5rem}
+.text{border-top:3px solid var(--blue);padding-top:18px;align-self:start}
 
-.more{padding-top:0;scroll-margin-top:32px}
-.credit{margin-top:8px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px;margin-top:40px}
-.grid img{width:100%;border-radius:8px;border:1px solid var(--line);margin-bottom:16px}
-.grid p{margin-top:8px}
-.grid .tech{color:var(--muted);font-size:.95rem}
-.paper{align-self:start;border-top:3px solid var(--green);padding-top:20px}
-
-.about{background:var(--surface);border-block:1px solid var(--line)}
-.about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,80px)}
-.about p{margin-top:16px}
-.skills>div{padding-block:16px;border-bottom:1px solid var(--line)}
-.skills>div:first-child{padding-top:0}
-.skills>div:last-child{border:0}
-.skills dt{font-weight:600}
-
-.contact .wrap{display:grid;gap:16px;justify-items:start}
-.mail{font-size:clamp(1.2rem,4vw,2rem);font-weight:600;overflow-wrap:anywhere}
+.end{background:var(--surface);border-top:1px solid var(--line)}
+.end .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:40px clamp(24px,5vw,64px)}
+.end p{margin-top:12px}
+.end h2{font-size:1.5rem}
+.mail{display:inline-block;margin-top:12px;font-size:clamp(1.2rem,4vw,1.9rem);font-weight:600;overflow-wrap:anywhere}
 footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.925rem}
 
+@media (max-width:960px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){
-  .hero .wrap,.feature .top,.work,.grid,.about .wrap{grid-template-columns:1fr}
-  .facts{grid-template-columns:1fr;gap:16px}
-  .work>:last-child{order:-1}
+  .hero{padding-top:28px}
+  .hero .wrap,.skill,.lead-works,.grid,.end .wrap{grid-template-columns:1fr}
+  .hero img{width:200px}
+  .hero .photo{order:-1}
   .name{display:none}
   header .wrap{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header,.actions{display:none}section{padding-block:20px}.work,.grid article{break-inside:avoid}}
+@media print{header,.actions{display:none}section{padding-block:20px}article,.skill{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -112,9 +91,8 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
   <div class="wrap">
     <a class="name" href="#top">สิรธีร์ โสมณวัฒน์</a>
     <nav aria-label="เมนูหลัก">
-      <a href="#works">JatToe</a>
-      <a href="#more">AI และข้อมูล</a>
-      <a href="#about">ประวัติ</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="#works">ผลงาน</a>
       <a href="#contact">ติดต่อ</a>
     </nav>
   </div>
@@ -126,165 +104,160 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
   <div class="wrap">
     <div>
       <h1>สิรธีร์ โสมณวัฒน์</h1>
-      <p class="lead">นักศึกษาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม กำลังมองหาที่ฝึกงานด้านพัฒนาเว็บ</p>
+      <p class="lead">ผมทำเว็บได้ตั้งแต่หน้าจอ ฐานข้อมูล ไปจนถึงการเชื่อมกับ LINE และ AI ตอนนี้กำลังมองหาที่ฝึกงานด้านพัฒนาเว็บ</p>
+      <p class="who">นักศึกษาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม</p>
       <div class="actions">
-        <a class="btn main" href="#works">ดูผลงาน</a>
+        <a class="btn main" href="#skills">ดูทักษะ</a>
         <a class="btn" href="mailto:68010974020@msu.ac.th">ส่งอีเมล</a>
       </div>
     </div>
-    <figure>
-      <img src="images/room-wood.webp" width="960" height="600" alt="ห้องนอนโทนไม้แบบ 3 มิติ มีโต๊ะคอม ชั้นหนังสือ และเตียง">
-      <figcaption>ห้องตัวอย่างจากเว็บ JatToe ผลงานหลักในพอร์ตนี้</figcaption>
-    </figure>
+    <div class="photo"><img src="images/profile.jpg" width="640" height="760" alt="รูปถ่ายของสิรธีร์ โสมณวัฒน์ ใส่เสื้อเชิ้ตขาวและเนกไท"></div>
   </div>
 </section>
 
-<section class="feature" id="works">
+<section class="skills" id="skills">
   <div class="wrap">
-    <div class="top">
+    <h2>ทักษะและงานที่ได้ใช้จริง</h2>
+
+    <div class="skill">
+      <h3>พัฒนาหน้าเว็บ</h3>
       <div>
-        <h2>JatToe เว็บออกแบบ<span class="nb">โต๊ะคอม</span>และห้องแบบ 3D</h2>
-        <p>ผู้ใช้ลากโต๊ะ จอ และของแต่งห้องมาวางในห้อง 3 มิติ เห็นภาพและงบรวมก่อนซื้อจริง ใช้งานได้บนเบราว์เซอร์โดยไม่ต้องสมัครสมาชิก</p>
-        <p>ทำร่วมกับอนพัช จันทร์จำนงค์ เป็นโปรเจกต์รายวิชา Digital Marketing &amp; E-Commerce ที่เปิดใช้งานจริงบนโดเมน jattoe.com ข้อมูลผู้ใช้เก็บในเบราว์เซอร์ และราคาสินค้าเป็นข้อมูลตัวอย่าง</p>
-        <div class="actions">
-          <a class="btn main" href="https://jattoe.com">เปิดเว็บ JatToe</a>
-          <a class="btn" href="https://github.com/68010974020-prog/jattoe">ดูโค้ด</a>
-        </div>
+        <ul class="tools"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Bootstrap</li></ul>
+        <p>ทำหน้าเว็บที่อ่านง่ายและใช้ได้ทั้งบนคอมและมือถือ</p>
+        <p class="used">ใช้จริงใน <a href="#mbs">เว็บรับสมัคร MBS</a>, <a href="#jattoe">JatToe</a>, <a href="#parks">เที่ยวอุทยานไทย</a></p>
       </div>
-      <img src="images/room-gaming.webp" width="960" height="600" loading="lazy" alt="ห้องเกมมิ่งโทนมืดแบบ 3 มิติ มีไฟนีออนสีม่วงและฟ้า">
     </div>
-    <dl class="facts">
-      <div><dt>หน้าเว็บและ 3D</dt><dd>React, TypeScript, Three.js, Tailwind CSS</dd></div>
-      <div><dt>6 ภาษา</dt><dd>ไทย อังกฤษ จีน ญี่ปุ่น เกาหลี สเปน</dd></div>
-      <div><dt>ขึ้นเว็บอัตโนมัติ</dt><dd>GitHub Actions build และอัปโหลดทุกครั้งที่ push</dd></div>
-    </dl>
+
+    <div class="skill">
+      <h3>ระบบหลังบ้านและฐานข้อมูล</h3>
+      <div>
+        <ul class="tools"><li>Node.js</li><li>Express</li><li>PHP</li><li>Python</li><li>MySQL</li><li>Oracle SQL</li></ul>
+        <p>ทำ API ออกแบบตาราง และจัดการผู้ใช้หลายสิทธิ์</p>
+        <p class="used">ใช้จริงใน <a href="#line">ระบบแจ้งซ่อม LINE</a>, <a href="#disastermind">DisasterMind AI</a></p>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>เชื่อมต่อบริการและ AI</h3>
+      <div>
+        <ul class="tools"><li>LINE Messaging API</li><li>MCP</li><li>CrewAI</li></ul>
+        <p>ต่อระบบเข้ากับ LINE ข้อมูลเปิดของรัฐ และ AI Agent</p>
+        <p class="used">ใช้จริงใน <a href="#line">ระบบแจ้งซ่อม LINE</a>, <a href="#truthshield">TruthShield AI</a>, <a href="#disastermind">DisasterMind AI</a></p>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>วิเคราะห์ข้อมูลและแดชบอร์ด</h3>
+      <div>
+        <ul class="tools"><li>Excel</li><li>K-Means</li><li>Altair AI Studio</li></ul>
+        <p>ทำความสะอาดข้อมูล วิเคราะห์ แล้วนำเสนอเป็นกราฟและแผนที่</p>
+        <p class="used">ใช้จริงใน <a href="#sme">SME Bank Insight</a>, <a href="#skillsmap">Skills Mapping</a>, <a href="#pop">แดชบอร์ดประชากรไทย</a>, <a href="#rain">บทความวิจัยเรื่องฝน</a></p>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>งาน 3D บนเว็บ</h3>
+      <div>
+        <ul class="tools"><li>Three.js</li></ul>
+        <p>สร้างฉาก 3 มิติที่ผู้ใช้หมุนและโต้ตอบได้ในเบราว์เซอร์</p>
+        <p class="used">ใช้จริงใน <a href="#jattoe">JatToe</a>, <a href="#orgxen">OrgXen AI</a></p>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>เครื่องมือที่ใช้ทำงาน</h3>
+      <div>
+        <ul class="tools"><li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>VS Code</li></ul>
+        <p>กำลังเรียนรู้เพิ่ม: Cloud Computing และการวิเคราะห์และออกแบบระบบ</p>
+      </div>
+    </div>
+
   </div>
 </section>
 
-<section>
+<section id="works">
   <div class="wrap">
-    <h2>งานแต่ละส่วนใน JatToe</h2>
-    <div class="works">
+    <h2>ผลงาน</h2>
+    <div class="lead-works">
 
-      <article class="work">
-        <div>
-          <h3>โปรแกรมจัดห้อง 3D</h3>
-          <p>เลือกของจาก 14 หมวด ย้าย หมุน ปรับขนาดและสีได้ บันทึกแบบ แชร์เป็นลิงก์ หรือส่งออกเป็นภาพ PNG</p>
-          <p class="tech">React Three Fiber, Zustand</p>
-          <p><a href="https://jattoe.com/designer">ลองจัดห้อง</a></p>
-        </div>
-        <img src="images/room-office.webp" width="960" height="600" loading="lazy" alt="ห้องทำงานแบบ 3 มิติ มีโต๊ะ ชั้นหนังสือ และเก้าอี้สีเขียว">
+      <article id="mbs">
+        <img src="images/mbs-admission.jpg" width="1200" height="750" loading="lazy" alt="หน้าแรกเว็บรับสมัครนิสิต คณะการบัญชีและการจัดการ มหาวิทยาลัยมหาสารคาม">
+        <h3>เว็บรับสมัครนิสิต MBS</h3>
+        <p>เว็บรับสมัครนิสิตของคณะการบัญชีและการจัดการ มหาวิทยาลัยมหาสารคาม รวมหลักสูตร โควตา คุณสมบัติ และกำหนดการไว้ในหน้าเดียว</p>
+        <p class="tech">HTML, CSS, JavaScript, Bootstrap</p>
+        <p><a href="https://mbs2.msu.ac.th/mbs_admission/">เปิดเว็บ</a></p>
       </article>
 
-      <article class="work">
-        <div>
-          <h3>จัดสเปคคอม</h3>
-          <p>เลือกชิ้นส่วนรุ่นจริง ระบบตรวจให้ว่าซ็อกเก็ต แรม ขนาดเคส และกำลังไฟเข้ากันได้ไหม แล้วแสดงเครื่องที่จัดเป็นโมเดล 3D มีสเปคสำเร็จรูปให้เริ่ม 16 ชุด</p>
-          <p class="tech">TypeScript, Three.js</p>
-          <p><a href="https://jattoe.com/pc-builder">ลองจัดสเปค</a></p>
-        </div>
-        <div class="pair">
-          <img src="images/pc-black.webp" width="640" height="640" loading="lazy" alt="โมเดล 3 มิติของคอมพิวเตอร์เคสใสสีดำ">
-          <img src="images/pc-white.webp" width="640" height="640" loading="lazy" alt="โมเดล 3 มิติของคอมพิวเตอร์เคสใสสีขาว">
-        </div>
-      </article>
 
-      <article class="work">
-        <div>
-          <h3>อีเมลการตลาด</h3>
-          <p>อีเมล HTML 3 ฉบับสำหรับแบรนด์ JatToe ได้แก่ ต้อนรับสมาชิก ขอบคุณลูกค้า และโปรโมชันปีใหม่</p>
-          <p class="tech">HTML, CSS</p>
-          <p><a href="https://github.com/68010974020-prog/jattoe/tree/main/emails">ดูไฟล์อีเมล</a></p>
-        </div>
-        <div class="mails">
-          <img src="images/hero-promotion.jpg" width="1200" height="652" loading="lazy" alt="ภาพหัวอีเมลโปรโมชัน โต๊ะเกมมิ่งไฟม่วง">
-          <img src="images/hero-welcome.jpg" width="1200" height="652" loading="lazy" alt="ภาพหัวอีเมลต้อนรับ โต๊ะทำงานข้างชั้นหนังสือ">
-          <img src="images/hero-thankyou.jpg" width="1200" height="652" loading="lazy" alt="ภาพหัวอีเมลขอบคุณ โต๊ะไม้กับเก้าอี้สีขาว">
-        </div>
+      <article id="line">
+        <img src="images/line-repair.jpg" width="1200" height="750" loading="lazy" alt="หน้าเข้าสู่ระบบ MBS Repair ระบบแจ้งซ่อมออนไลน์">
+        <h3>ระบบแจ้งซ่อมผ่าน LINE OA</h3>
+        <p>แจ้งซ่อมและส่งรูปผ่านแชต LINE ช่างกดรับงานและปิดงานได้ในแชต ผู้แจ้งได้รับสถานะอัตโนมัติและให้ดาวได้ มีเว็บหลังบ้านดูภาพรวมและส่งออกรายงาน Excel กับ PDF ทำร่วมกับอนพัช จันทร์จำนงค์</p>
+        <p class="tech">Node.js, Express, MySQL, LINE Messaging API</p>
       </article>
-
-      <article class="work">
-        <div>
-          <h3>SEO และสถิติผู้เข้าชม</h3>
-          <p>เขียนบทความแนะนำ หน้าหมวดสินค้า และข้อมูลแบบ structured data ให้เครื่องมือค้นหาอ่านได้ พร้อมหน้าแอดมินดูสถิติผู้เข้าชมแบบไม่ระบุตัวตน</p>
-          <p class="tech">PHP, structured data, Google Search Console</p>
-          <p><a href="https://jattoe.com/guides">อ่านบทความในเว็บ</a></p>
-        </div>
-        <img src="images/room-pastel.webp" width="960" height="600" loading="lazy" alt="ห้องนอนโทนชมพูพาสเทลแบบ 3 มิติ">
-      </article>
-
-      <!-- เพิ่มผลงานใหม่: คัดลอกบล็อกนี้ออกมานอกคอมเมนต์ แล้วใส่รูปไว้ในโฟลเดอร์ images
-      <article class="work">
-        <div>
-          <h3>ชื่อผลงาน</h3>
-          <p>ทำอะไร ให้ใครใช้ และคุณรับผิดชอบส่วนไหน</p>
-          <p class="tech">เครื่องมือที่ใช้</p>
-          <p><a href="ลิงก์ผลงาน">ดูผลงาน</a></p>
-        </div>
-        <img src="images/ชื่อไฟล์.jpg" loading="lazy" alt="คำอธิบายรูป">
-      </article>
-      -->
 
     </div>
-  </div>
-</section>
 
-<section class="more" id="more">
-  <div class="wrap">
-    <h2>ผลงานด้าน AI และข้อมูล</h2>
-    <p class="credit">ทุกชิ้นในส่วนนี้ทำร่วมกับอนพัช จันทร์จำนงค์</p>
+    <h2 class="sub">ผลงานที่ทำร่วมกับอนพัช จันทร์จำนงค์</h2>
     <div class="grid">
 
-      <article>
+      <article id="jattoe">
+        <img class="room" src="images/room-gaming.webp" width="1200" height="750" loading="lazy" alt="ห้องเกมมิ่งแบบ 3 มิติจากเว็บ JatToe">
+        <h3>JatToe</h3>
+        <p>เว็บออกแบบโต๊ะคอมและห้องแบบ 3D พร้อมจัดสเปคคอมและคำนวณงบ โปรเจกต์รายวิชาที่เปิดใช้งานจริง รองรับ 6 ภาษา</p>
+        <p class="tech">React, TypeScript, Three.js</p>
+        <p><a href="https://jattoe.com">เปิดเว็บ</a> · <a href="https://github.com/68010974020-prog/jattoe">ดูโค้ด</a></p>
+      </article>
+
+      <article id="truthshield">
         <img src="images/truthshield.jpg" width="1200" height="750" loading="lazy" alt="หน้าตรวจสอบข่าวและภาพของ TruthShield AI">
         <h3>TruthShield AI</h3>
         <p>เว็บตรวจสอบข่าว ลิงก์ และภาพที่อาจสร้างด้วย AI ใช้ AI Agent 4 ตัวช่วยกันหาหลักฐาน แล้วให้กฎที่เขียนไว้เป็นผู้ตัดสินผล ไม่ให้ AI ตัดสินเอง</p>
         <p class="tech">Python, CrewAI, MCP, โมเดลภาษาที่รันในเครื่อง</p>
       </article>
 
-      <article>
+      <article id="disastermind">
         <img src="images/disastermind.jpg" width="1200" height="750" loading="lazy" alt="แผนที่ประเทศไทยแสดงปริมาณฝนรายจังหวัดใน DisasterMind AI">
         <h3>DisasterMind AI</h3>
         <p>แผนที่ฝนและสถานการณ์น้ำ 77 จังหวัด เชื่อมกับคลังของช่วยเหลือใน Odoo เพื่อร่างใบส่งของให้คนอนุมัติ เป็นต้นแบบเพื่อการศึกษา</p>
         <p class="tech">Python, MCP, CrewAI, ThaiWater API, Open-Meteo</p>
       </article>
 
-      <article>
+      <article id="orgxen">
         <img src="images/orgxen.jpg" width="1200" height="750" loading="lazy" alt="อาคาร 3 มิติ 6 ชั้นใน OrgXen AI ชั้น DevOps เป็นสีแดงและชั้นที่ได้รับผลกระทบเป็นสีส้ม">
         <h3>OrgXen AI</h3>
         <p>ต้นแบบองค์กรจำลองแบบ 3D แต่ละชั้นของอาคารคือหนึ่งหน่วยงาน กดจำลองเหตุขัดข้องแล้วดูได้ว่ากระทบทีมไหนต่อและล่าช้ากี่วัน ใช้ข้อมูลจำลองทั้งหมด</p>
         <p class="tech">JavaScript, Three.js</p>
       </article>
 
-      <article>
+      <article id="skillsmap">
         <img src="images/skills-mapping.jpg" width="1200" height="750" loading="lazy" alt="หน้าภาพรวมของ BC 2570 Skills Mapping">
         <h3>BC 2570 Skills Mapping</h3>
         <p>เทียบทักษะที่ประกาศงานไอทีบน JobsDB ต้องการ กับรายวิชาในหลักสูตรคอมพิวเตอร์ธุรกิจ เพื่อดูว่าหลักสูตรครอบคลุมทักษะไหนแล้วบ้าง</p>
         <p class="tech">HTML, CSS, JavaScript</p>
       </article>
 
-      <article>
+      <article id="sme">
         <img src="images/sme-insight.jpg" width="1200" height="750" loading="lazy" alt="แผนที่ประเทศไทยแสดงสัดส่วนสินเชื่อรายจังหวัด">
         <h3>SME Bank Insight</h3>
         <p>แดชบอร์ดสัดส่วนวงเงินและบัญชีสินเชื่อ SME ใน 77 จังหวัด งวดมกราคม 2566 มีแผนที่ อันดับ และหน้าเปรียบเทียบจังหวัด</p>
         <p class="tech">TypeScript, Playwright</p>
       </article>
 
-      <article>
+      <article id="parks">
         <img src="images/thai-parks.jpg" width="1200" height="750" loading="lazy" alt="หน้าแรกของเว็บเที่ยวอุทยานไทย มีภาพท้องฟ้าที่ฉีกเปิดออก">
         <h3>เที่ยวอุทยานไทย</h3>
         <p>เว็บค้นหาแหล่งท่องเที่ยวในอุทยานแห่งชาติจากข้อมูลเปิดของกรมอุทยานฯ ดูตามธีม จังหวัด หรือบนแผนที่</p>
         <p class="tech">HTML, JavaScript, Leaflet</p>
       </article>
 
-      <article class="paper">
+      <article id="rain" class="text">
         <h3>บทความวิจัย: จัดกลุ่มฝน 77 จังหวัดด้วย K-Means</h3>
         <p>ใช้ข้อมูลฝนรายเดือน พ.ศ. 2568 แบ่งจังหวัดได้ 3 กลุ่ม พบว่าบางกลุ่มมีฝนเฉลี่ยใกล้กัน แต่ช่วงที่ฝนตกหนักต่างกันชัดเจน บทความสำหรับงานประชุมวิชาการ AUCC 2026</p>
-        <p class="tech">CRISP-DM, Altair AI Studio</p>
-        <p class="tech">ผู้เขียน: สิรธีร์ โสมณวัฒน์, อนพัช จันทร์จำนงค์, หฤษฎ์ เทพอักษร และพรภิยา ม่วงเขียว</p>
+        <p class="tech">CRISP-DM, Altair AI Studio<br>ผู้เขียน: สิรธีร์ โสมณวัฒน์, อนพัช จันทร์จำนงค์, หฤษฎ์ เทพอักษร และพรภิยา ม่วงเขียว</p>
       </article>
 
-      <article class="paper">
+      <article id="pop" class="text">
         <h3>แดชบอร์ดประชากรไทย</h3>
         <p>สถิติการเกิดและการตายของไทย พ.ศ. 2561–2568 เลือกช่วงปีได้ และนำเข้าไฟล์ Excel ชุดใหม่ได้</p>
         <p class="tech">HTML, JavaScript, Bootstrap</p>
@@ -295,27 +268,17 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
   </div>
 </section>
 
-<section class="about" id="about">
+<section class="end" id="contact">
   <div class="wrap">
     <div>
-      <h2>ประวัติและทักษะ</h2>
-      <p>ผมสนใจงานพัฒนาเว็บไซต์และระบบฐานข้อมูล เป้าหมายคือการเป็น Full Stack Developer</p>
-      <p><strong>การศึกษา</strong><br>สาขาคอมพิวเตอร์ธุรกิจ<br>คณะการบัญชีและการจัดการ<br>มหาวิทยาลัยมหาสารคาม<br><span class="muted">กำลังศึกษาระดับปริญญาตรี</span></p>
+      <h2>การศึกษา</h2>
+      <p>สาขาคอมพิวเตอร์ธุรกิจ<br>คณะการบัญชีและการจัดการ<br>มหาวิทยาลัยมหาสารคาม<br><span class="tech">กำลังศึกษาระดับปริญญาตรี</span></p>
     </div>
-    <dl class="skills">
-      <div><dt>พัฒนาเว็บ</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS, PHP</dd></div>
-      <div><dt>ฐานข้อมูล</dt><dd>MySQL, Oracle SQL</dd></div>
-      <div><dt>เครื่องมือ</dt><dd>Git, GitHub, GitHub Actions, VS Code</dd></div>
-      <div><dt>กำลังเรียนรู้</dt><dd>Cloud Computing, การออกแบบฐานข้อมูล, การวิเคราะห์และออกแบบระบบ</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>สนใจรับฝึกงาน ติดต่อได้ทางอีเมล</h2>
-    <a class="mail" href="mailto:68010974020@msu.ac.th">68010974020@msu.ac.th</a>
-    <a href="https://github.com/68010974020-prog">github.com/68010974020-prog</a>
+    <div>
+      <h2>สนใจรับฝึกงาน ติดต่อได้ทางอีเมล</h2>
+      <a class="mail" href="mailto:68010974020@msu.ac.th">68010974020@msu.ac.th</a>
+      <p><a href="https://github.com/68010974020-prog">github.com/68010974020-prog</a></p>
+    </div>
   </div>
 </section>
 
