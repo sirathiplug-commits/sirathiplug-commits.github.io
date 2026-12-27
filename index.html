@@ -75,6 +75,14 @@ figure{margin:0}
 .mails img{border-radius:8px}
 .mails img:first-child{grid-column:1/-1}
 
+.more{padding-top:0;scroll-margin-top:32px}
+.credit{margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px;margin-top:40px}
+.grid img{width:100%;border-radius:8px;border:1px solid var(--line);margin-bottom:16px}
+.grid p{margin-top:8px}
+.grid .tech{color:var(--muted);font-size:.95rem}
+.paper{align-self:start;border-top:3px solid var(--green);padding-top:20px}
+
 .about{background:var(--surface);border-block:1px solid var(--line)}
 .about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,80px)}
 .about p{margin-top:16px}
@@ -88,14 +96,14 @@ figure{margin:0}
 footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.925rem}
 
 @media (max-width:760px){
-  .hero .wrap,.feature .top,.work,.about .wrap{grid-template-columns:1fr}
+  .hero .wrap,.feature .top,.work,.grid,.about .wrap{grid-template-columns:1fr}
   .facts{grid-template-columns:1fr;gap:16px}
   .work>:last-child{order:-1}
   .name{display:none}
   header .wrap{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header,.actions{display:none}section{padding-block:20px}.work{break-inside:avoid}}
+@media print{header,.actions{display:none}section{padding-block:20px}.work,.grid article{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -104,8 +112,9 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
   <div class="wrap">
     <a class="name" href="#top">สิรธีร์ โสมณวัฒน์</a>
     <nav aria-label="เมนูหลัก">
-      <a href="#works">ผลงาน</a>
-      <a href="#about">ประวัติและทักษะ</a>
+      <a href="#works">JatToe</a>
+      <a href="#more">AI และข้อมูล</a>
+      <a href="#about">ประวัติ</a>
       <a href="#contact">ติดต่อ</a>
     </nav>
   </div>
@@ -136,7 +145,7 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
       <div>
         <h2>JatToe เว็บออกแบบ<span class="nb">โต๊ะคอม</span>และห้องแบบ 3D</h2>
         <p>ผู้ใช้ลากโต๊ะ จอ และของแต่งห้องมาวางในห้อง 3 มิติ เห็นภาพและงบรวมก่อนซื้อจริง ใช้งานได้บนเบราว์เซอร์โดยไม่ต้องสมัครสมาชิก</p>
-        <p>เป็นโปรเจกต์รายวิชา Digital Marketing &amp; E-Commerce ที่เปิดใช้งานจริงบนโดเมน jattoe.com ข้อมูลผู้ใช้เก็บในเบราว์เซอร์ และราคาสินค้าเป็นข้อมูลตัวอย่าง</p>
+        <p>ทำร่วมกับอนพัช จันทร์จำนงค์ เป็นโปรเจกต์รายวิชา Digital Marketing &amp; E-Commerce ที่เปิดใช้งานจริงบนโดเมน jattoe.com ข้อมูลผู้ใช้เก็บในเบราว์เซอร์ และราคาสินค้าเป็นข้อมูลตัวอย่าง</p>
         <div class="actions">
           <a class="btn main" href="https://jattoe.com">เปิดเว็บ JatToe</a>
           <a class="btn" href="https://github.com/68010974020-prog/jattoe">ดูโค้ด</a>
@@ -215,6 +224,72 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
         <img src="images/ชื่อไฟล์.jpg" loading="lazy" alt="คำอธิบายรูป">
       </article>
       -->
+
+    </div>
+  </div>
+</section>
+
+<section class="more" id="more">
+  <div class="wrap">
+    <h2>ผลงานด้าน AI และข้อมูล</h2>
+    <p class="credit">ทุกชิ้นในส่วนนี้ทำร่วมกับอนพัช จันทร์จำนงค์</p>
+    <div class="grid">
+
+      <article>
+        <img src="images/truthshield.jpg" width="1200" height="750" loading="lazy" alt="หน้าตรวจสอบข่าวและภาพของ TruthShield AI">
+        <h3>TruthShield AI</h3>
+        <p>เว็บตรวจสอบข่าว ลิงก์ และภาพที่อาจสร้างด้วย AI ใช้ AI Agent 4 ตัวช่วยกันหาหลักฐาน แล้วให้กฎที่เขียนไว้เป็นผู้ตัดสินผล ไม่ให้ AI ตัดสินเอง</p>
+        <p class="tech">Python, CrewAI, MCP, โมเดลภาษาที่รันในเครื่อง</p>
+      </article>
+
+      <article>
+        <img src="images/disastermind.jpg" width="1200" height="750" loading="lazy" alt="แผนที่ประเทศไทยแสดงปริมาณฝนรายจังหวัดใน DisasterMind AI">
+        <h3>DisasterMind AI</h3>
+        <p>แผนที่ฝนและสถานการณ์น้ำ 77 จังหวัด เชื่อมกับคลังของช่วยเหลือใน Odoo เพื่อร่างใบส่งของให้คนอนุมัติ เป็นต้นแบบเพื่อการศึกษา</p>
+        <p class="tech">Python, MCP, CrewAI, ThaiWater API, Open-Meteo</p>
+      </article>
+
+      <article>
+        <img src="images/orgxen.jpg" width="1200" height="750" loading="lazy" alt="อาคาร 3 มิติ 6 ชั้นใน OrgXen AI ชั้น DevOps เป็นสีแดงและชั้นที่ได้รับผลกระทบเป็นสีส้ม">
+        <h3>OrgXen AI</h3>
+        <p>ต้นแบบองค์กรจำลองแบบ 3D แต่ละชั้นของอาคารคือหนึ่งหน่วยงาน กดจำลองเหตุขัดข้องแล้วดูได้ว่ากระทบทีมไหนต่อและล่าช้ากี่วัน ใช้ข้อมูลจำลองทั้งหมด</p>
+        <p class="tech">JavaScript, Three.js</p>
+      </article>
+
+      <article>
+        <img src="images/skills-mapping.jpg" width="1200" height="750" loading="lazy" alt="หน้าภาพรวมของ BC 2570 Skills Mapping">
+        <h3>BC 2570 Skills Mapping</h3>
+        <p>เทียบทักษะที่ประกาศงานไอทีบน JobsDB ต้องการ กับรายวิชาในหลักสูตรคอมพิวเตอร์ธุรกิจ เพื่อดูว่าหลักสูตรครอบคลุมทักษะไหนแล้วบ้าง</p>
+        <p class="tech">HTML, CSS, JavaScript</p>
+      </article>
+
+      <article>
+        <img src="images/sme-insight.jpg" width="1200" height="750" loading="lazy" alt="แผนที่ประเทศไทยแสดงสัดส่วนสินเชื่อรายจังหวัด">
+        <h3>SME Bank Insight</h3>
+        <p>แดชบอร์ดสัดส่วนวงเงินและบัญชีสินเชื่อ SME ใน 77 จังหวัด งวดมกราคม 2566 มีแผนที่ อันดับ และหน้าเปรียบเทียบจังหวัด</p>
+        <p class="tech">TypeScript, Playwright</p>
+      </article>
+
+      <article>
+        <img src="images/thai-parks.jpg" width="1200" height="750" loading="lazy" alt="หน้าแรกของเว็บเที่ยวอุทยานไทย มีภาพท้องฟ้าที่ฉีกเปิดออก">
+        <h3>เที่ยวอุทยานไทย</h3>
+        <p>เว็บค้นหาแหล่งท่องเที่ยวในอุทยานแห่งชาติจากข้อมูลเปิดของกรมอุทยานฯ ดูตามธีม จังหวัด หรือบนแผนที่</p>
+        <p class="tech">HTML, JavaScript, Leaflet</p>
+      </article>
+
+      <article class="paper">
+        <h3>บทความวิจัย: จัดกลุ่มฝน 77 จังหวัดด้วย K-Means</h3>
+        <p>ใช้ข้อมูลฝนรายเดือน พ.ศ. 2568 แบ่งจังหวัดได้ 3 กลุ่ม พบว่าบางกลุ่มมีฝนเฉลี่ยใกล้กัน แต่ช่วงที่ฝนตกหนักต่างกันชัดเจน บทความสำหรับงานประชุมวิชาการ AUCC 2026</p>
+        <p class="tech">CRISP-DM, Altair AI Studio</p>
+        <p class="tech">ผู้เขียน: สิรธีร์ โสมณวัฒน์, อนพัช จันทร์จำนงค์, หฤษฎ์ เทพอักษร และพรภิยา ม่วงเขียว</p>
+      </article>
+
+      <article class="paper">
+        <h3>แดชบอร์ดประชากรไทย</h3>
+        <p>สถิติการเกิดและการตายของไทย พ.ศ. 2561–2568 เลือกช่วงปีได้ และนำเข้าไฟล์ Excel ชุดใหม่ได้</p>
+        <p class="tech">HTML, JavaScript, Bootstrap</p>
+        <p><a href="https://claude.ai/artifact/FVWQvpEkZYLuhoH4RHUUaj">เปิดแดชบอร์ด</a></p>
+      </article>
 
     </div>
   </div>
