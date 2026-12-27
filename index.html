@@ -3,262 +3,249 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>My Portfolio</title>
-
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-
+<title>สิรธีร์ โสมณวัฒน์ | พอร์ตโฟลิโอสมัครฝึกงาน</title>
+<meta name="description" content="พอร์ตโฟลิโอของสิรธีร์ โสมณวัฒน์ นักศึกษาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม สนใจฝึกงานด้านพัฒนาเว็บ">
+<meta property="og:title" content="สิรธีร์ โสมณวัฒน์ | พอร์ตโฟลิโอสมัครฝึกงาน">
+<meta property="og:description" content="นักศึกษาคอมพิวเตอร์ธุรกิจ สนใจฝึกงานด้านพัฒนาเว็บ">
+<meta property="og:image" content="https://68010974020-prog.github.io/images/hero-welcome.jpg">
+<meta property="og:url" content="https://68010974020-prog.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-
-body{
-    background:#f5f7fb;
-    font-family: 'Segoe UI',sans-serif;
+:root{
+  --bg:#f3f5f4; --surface:#fff; --ink:#17211c; --muted:#55635b;
+  --line:#d5ddd8; --green:#24603f; --green-dark:#184a2f; --night:#15131f;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.75 Anuphan,"Noto Sans Thai","Leelawadee UI",sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:600}
+h3{font-size:1.25rem;font-weight:600}
+a{color:var(--green);text-underline-offset:.25em}
+a:hover{color:var(--green-dark)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(56px,8vw,96px)}
+.nb{white-space:nowrap}
+.muted{color:var(--muted)}
 
-.hero{
-    background:linear-gradient(135deg,#0d6efd,#6610f2);
-    color:white;
-    padding:70px 20px;
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+header a{color:var(--ink);text-decoration:none;white-space:nowrap}
+header a:hover{color:var(--green)}
+.name{font-weight:600}
+nav{display:flex;gap:clamp(14px,3vw,28px)}
+nav a{padding-block:10px}
+
+.hero{padding-block:clamp(32px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:700;line-height:1.25}
+.hero .lead{margin-top:16px;font-size:1.2rem;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:10px 22px;border:1.5px solid var(--green);border-radius:8px;font-weight:500;text-decoration:none}
+.btn.main{background:var(--green);color:#fff}
+.btn.main:hover{background:var(--green-dark);color:#fff}
+figcaption{font-size:.925rem;color:var(--muted);margin-top:8px}
+figure{margin:0}
+.hero figcaption{text-align:center}
+
+.feature{background:var(--night);color:#f1eff8}
+.feature a:not(.btn){color:#c9b8ff}
+.feature .top{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.feature p{margin-top:16px;color:#cfcbdc}
+.feature .btn{border-color:#c9b8ff;color:#f1eff8}
+.feature .btn.main{background:#c9b8ff;color:var(--night)}
+.feature .btn:hover{background:#e0d6ff;color:var(--night)}
+.feature :focus-visible{outline-color:#c9b8ff}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;padding-top:28px;border-top:1px solid #3a364c}
+.facts dt{font-weight:600}
+.facts dd{color:#cfcbdc}
+
+.works{display:grid;gap:clamp(48px,7vw,80px);margin-top:40px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.work p{margin-top:10px;max-width:34em}
+.work .tech{color:var(--muted);font-size:.95rem}
+.pair{display:grid;grid-template-columns:1fr 1fr}
+.mails{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mails img{border-radius:8px}
+.mails img:first-child{grid-column:1/-1}
+
+.about{background:var(--surface);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,80px)}
+.about p{margin-top:16px}
+.skills>div{padding-block:16px;border-bottom:1px solid var(--line)}
+.skills>div:first-child{padding-top:0}
+.skills>div:last-child{border:0}
+.skills dt{font-weight:600}
+
+.contact .wrap{display:grid;gap:16px;justify-items:start}
+.mail{font-size:clamp(1.2rem,4vw,2rem);font-weight:600;overflow-wrap:anywhere}
+footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.925rem}
+
+@media (max-width:760px){
+  .hero .wrap,.feature .top,.work,.about .wrap{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr;gap:16px}
+  .work>:last-child{order:-1}
+  .name{display:none}
+  header .wrap{justify-content:center}
 }
-
-.profile{
-    width:180px;
-    height:180px;
-    object-fit:cover;
-    border-radius:50%;
-    border:6px solid white;
-    box-shadow:0 10px 25px rgba(0,0,0,.25);
-}
-
-.card{
-    border:none;
-    border-radius:18px;
-    box-shadow:0 5px 18px rgba(0,0,0,.08);
-}
-
-.skill{
-    margin:5px;
-    font-size:15px;
-}
-
-footer{
-    background:#212529;
-    color:white;
-}
-
-a{
-    text-decoration:none;
-}
-
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.actions{display:none}section{padding-block:20px}.work{break-inside:avoid}}
 </style>
-
 </head>
 <body>
 
-<section class="hero text-center">
+<header>
+  <div class="wrap">
+    <a class="name" href="#top">สิรธีร์ โสมณวัฒน์</a>
+    <nav aria-label="เมนูหลัก">
+      <a href="#works">ผลงาน</a>
+      <a href="#about">ประวัติและทักษะ</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
 
-<img src="profile.jpg" class="profile mb-3">
+<main id="top">
 
-<h1>ชื่อ - นามสกุล</h1>
-
-<h4>Business Computer Student</h4>
-
-<p>
-Mahasarakham University
-</p>
-
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>สิรธีร์ โสมณวัฒน์</h1>
+      <p class="lead">นักศึกษาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม กำลังมองหาที่ฝึกงานด้านพัฒนาเว็บ</p>
+      <div class="actions">
+        <a class="btn main" href="#works">ดูผลงาน</a>
+        <a class="btn" href="mailto:68010974020@msu.ac.th">ส่งอีเมล</a>
+      </div>
+    </div>
+    <figure>
+      <img src="images/room-wood.webp" width="960" height="600" alt="ห้องนอนโทนไม้แบบ 3 มิติ มีโต๊ะคอม ชั้นหนังสือ และเตียง">
+      <figcaption>ห้องตัวอย่างจากเว็บ JatToe ผลงานหลักในพอร์ตนี้</figcaption>
+    </figure>
+  </div>
 </section>
 
-<div class="container my-5">
-
-<div class="row g-4">
-
-<div class="col-lg-6">
-
-<div class="card p-4 h-100">
-
-<h3>
-<i class="bi bi-person-circle"></i>
-About Me
-</h3>
-
-<hr>
-
-<p>
-
-สวัสดีครับ ผมกำลังศึกษาระดับปริญญาตรี
-คณะการบัญชีและการจัดการ
-สาขาคอมพิวเตอร์ธุรกิจ
-มหาวิทยาลัยมหาสารคาม
-
-มีความสนใจด้าน Web Development,
-Database,
-Cloud Computing
-และการพัฒนาระบบสารสนเทศ
-
-กำลังฝึกฝนการเขียนโปรแกรมและพัฒนาเว็บไซต์
-เพื่อเตรียมความพร้อมสำหรับการฝึกงานและการทำงานในอนาคต
-
-</p>
-
-</div>
-
-</div>
-
-<div class="col-lg-6">
-
-<div class="card p-4 h-100">
-
-<h3>
-
-<i class="bi bi-mortarboard-fill"></i>
-
-Education
-
-</h3>
-
-<hr>
-
-<h5>Mahasarakham University</h5>
-
-<p>
-
-Faculty of Accountancy and Management
-
-<br>
-
-Business Computer
-
-</p>
-
-<p>
-
-กำลังศึกษา
-
-</p>
-
-</div>
-
-</div>
-
-<div class="col-lg-6">
-
-<div class="card p-4 h-100">
-
-<h3>
-
-<i class="bi bi-code-slash"></i>
-
-Skills
-
-</h3>
-
-<hr>
-
-<span class="badge bg-primary skill">HTML</span>
-
-<span class="badge bg-success skill">CSS</span>
-
-<span class="badge bg-warning text-dark skill">JavaScript</span>
-
-<span class="badge bg-danger skill">PHP</span>
-
-<span class="badge bg-dark skill">MySQL</span>
-
-<span class="badge bg-info text-dark skill">Bootstrap</span>
-
-<span class="badge bg-secondary skill">Cloud Computing</span>
-
-<span class="badge bg-primary skill">Git</span>
-
-<span class="badge bg-success skill">GitHub</span>
-
-</div>
-
-</div>
-
-<div class="col-lg-6">
-
-<div class="card p-4 h-100">
-
-<h3>
-
-<i class="bi bi-folder-fill"></i>
-
-Projects
-
-</h3>
-
-<hr>
-
-<ul>
-
-<li>เว็บไซต์ Portfolio</li>
-
-<li>ระบบจัดการข้อมูลลูกค้า</li>
-
-<li>เว็บไซต์ร้านค้าออนไลน์</li>
-
-<li>Database Management</li>
-
-</ul>
-
-</div>
-
-</div>
-
-<div class="col-12">
-
-<div class="card p-4">
-
-<h3>
-
-<i class="bi bi-envelope-fill"></i>
-
-Contact
-
-</h3>
-
-<hr>
-
-<p>
-
-<i class="bi bi-envelope"></i>
-
-yourmail@gmail.com
-
-</p>
-
-<p>
-
-<i class="bi bi-github"></i>
-
-github.com/68010974020-prog
-
-</p>
-
-<p>
-
-<i class="bi bi-telephone-fill"></i>
-
-09x-xxx-xxxx
-
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<footer class="text-center py-4">
-
-© 2026 My Portfolio
-
-</footer>
-
+<section class="feature" id="works">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2>JatToe เว็บออกแบบ<span class="nb">โต๊ะคอม</span>และห้องแบบ 3D</h2>
+        <p>ผู้ใช้ลากโต๊ะ จอ และของแต่งห้องมาวางในห้อง 3 มิติ เห็นภาพและงบรวมก่อนซื้อจริง ใช้งานได้บนเบราว์เซอร์โดยไม่ต้องสมัครสมาชิก</p>
+        <p>เป็นโปรเจกต์รายวิชา Digital Marketing &amp; E-Commerce ที่เปิดใช้งานจริงบนโดเมน jattoe.com ข้อมูลผู้ใช้เก็บในเบราว์เซอร์ และราคาสินค้าเป็นข้อมูลตัวอย่าง</p>
+        <div class="actions">
+          <a class="btn main" href="https://jattoe.com">เปิดเว็บ JatToe</a>
+          <a class="btn" href="https://github.com/68010974020-prog/jattoe">ดูโค้ด</a>
+        </div>
+      </div>
+      <img src="images/room-gaming.webp" width="960" height="600" loading="lazy" alt="ห้องเกมมิ่งโทนมืดแบบ 3 มิติ มีไฟนีออนสีม่วงและฟ้า">
+    </div>
+    <dl class="facts">
+      <div><dt>หน้าเว็บและ 3D</dt><dd>React, TypeScript, Three.js, Tailwind CSS</dd></div>
+      <div><dt>6 ภาษา</dt><dd>ไทย อังกฤษ จีน ญี่ปุ่น เกาหลี สเปน</dd></div>
+      <div><dt>ขึ้นเว็บอัตโนมัติ</dt><dd>GitHub Actions build และอัปโหลดทุกครั้งที่ push</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>งานแต่ละส่วนใน JatToe</h2>
+    <div class="works">
+
+      <article class="work">
+        <div>
+          <h3>โปรแกรมจัดห้อง 3D</h3>
+          <p>เลือกของจาก 14 หมวด ย้าย หมุน ปรับขนาดและสีได้ บันทึกแบบ แชร์เป็นลิงก์ หรือส่งออกเป็นภาพ PNG</p>
+          <p class="tech">React Three Fiber, Zustand</p>
+          <p><a href="https://jattoe.com/designer">ลองจัดห้อง</a></p>
+        </div>
+        <img src="images/room-office.webp" width="960" height="600" loading="lazy" alt="ห้องทำงานแบบ 3 มิติ มีโต๊ะ ชั้นหนังสือ และเก้าอี้สีเขียว">
+      </article>
+
+      <article class="work">
+        <div>
+          <h3>จัดสเปคคอม</h3>
+          <p>เลือกชิ้นส่วนรุ่นจริง ระบบตรวจให้ว่าซ็อกเก็ต แรม ขนาดเคส และกำลังไฟเข้ากันได้ไหม แล้วแสดงเครื่องที่จัดเป็นโมเดล 3D มีสเปคสำเร็จรูปให้เริ่ม 16 ชุด</p>
+          <p class="tech">TypeScript, Three.js</p>
+          <p><a href="https://jattoe.com/pc-builder">ลองจัดสเปค</a></p>
+        </div>
+        <div class="pair">
+          <img src="images/pc-black.webp" width="640" height="640" loading="lazy" alt="โมเดล 3 มิติของคอมพิวเตอร์เคสใสสีดำ">
+          <img src="images/pc-white.webp" width="640" height="640" loading="lazy" alt="โมเดล 3 มิติของคอมพิวเตอร์เคสใสสีขาว">
+        </div>
+      </article>
+
+      <article class="work">
+        <div>
+          <h3>อีเมลการตลาด</h3>
+          <p>อีเมล HTML 3 ฉบับสำหรับแบรนด์ JatToe ได้แก่ ต้อนรับสมาชิก ขอบคุณลูกค้า และโปรโมชันปีใหม่</p>
+          <p class="tech">HTML, CSS</p>
+          <p><a href="https://github.com/68010974020-prog/jattoe/tree/main/emails">ดูไฟล์อีเมล</a></p>
+        </div>
+        <div class="mails">
+          <img src="images/hero-promotion.jpg" width="1200" height="652" loading="lazy" alt="ภาพหัวอีเมลโปรโมชัน โต๊ะเกมมิ่งไฟม่วง">
+          <img src="images/hero-welcome.jpg" width="1200" height="652" loading="lazy" alt="ภาพหัวอีเมลต้อนรับ โต๊ะทำงานข้างชั้นหนังสือ">
+          <img src="images/hero-thankyou.jpg" width="1200" height="652" loading="lazy" alt="ภาพหัวอีเมลขอบคุณ โต๊ะไม้กับเก้าอี้สีขาว">
+        </div>
+      </article>
+
+      <article class="work">
+        <div>
+          <h3>SEO และสถิติผู้เข้าชม</h3>
+          <p>เขียนบทความแนะนำ หน้าหมวดสินค้า และข้อมูลแบบ structured data ให้เครื่องมือค้นหาอ่านได้ พร้อมหน้าแอดมินดูสถิติผู้เข้าชมแบบไม่ระบุตัวตน</p>
+          <p class="tech">PHP, structured data, Google Search Console</p>
+          <p><a href="https://jattoe.com/guides">อ่านบทความในเว็บ</a></p>
+        </div>
+        <img src="images/room-pastel.webp" width="960" height="600" loading="lazy" alt="ห้องนอนโทนชมพูพาสเทลแบบ 3 มิติ">
+      </article>
+
+      <!-- เพิ่มผลงานใหม่: คัดลอกบล็อกนี้ออกมานอกคอมเมนต์ แล้วใส่รูปไว้ในโฟลเดอร์ images
+      <article class="work">
+        <div>
+          <h3>ชื่อผลงาน</h3>
+          <p>ทำอะไร ให้ใครใช้ และคุณรับผิดชอบส่วนไหน</p>
+          <p class="tech">เครื่องมือที่ใช้</p>
+          <p><a href="ลิงก์ผลงาน">ดูผลงาน</a></p>
+        </div>
+        <img src="images/ชื่อไฟล์.jpg" loading="lazy" alt="คำอธิบายรูป">
+      </article>
+      -->
+
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>ประวัติและทักษะ</h2>
+      <p>ผมสนใจงานพัฒนาเว็บไซต์และระบบฐานข้อมูล เป้าหมายคือการเป็น Full Stack Developer</p>
+      <p><strong>การศึกษา</strong><br>สาขาคอมพิวเตอร์ธุรกิจ<br>คณะการบัญชีและการจัดการ<br>มหาวิทยาลัยมหาสารคาม<br><span class="muted">กำลังศึกษาระดับปริญญาตรี</span></p>
+    </div>
+    <dl class="skills">
+      <div><dt>พัฒนาเว็บ</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS, PHP</dd></div>
+      <div><dt>ฐานข้อมูล</dt><dd>MySQL, Oracle SQL</dd></div>
+      <div><dt>เครื่องมือ</dt><dd>Git, GitHub, GitHub Actions, VS Code</dd></div>
+      <div><dt>กำลังเรียนรู้</dt><dd>Cloud Computing, การออกแบบฐานข้อมูล, การวิเคราะห์และออกแบบระบบ</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>สนใจรับฝึกงาน ติดต่อได้ทางอีเมล</h2>
+    <a class="mail" href="mailto:68010974020@msu.ac.th">68010974020@msu.ac.th</a>
+    <a href="https://github.com/68010974020-prog">github.com/68010974020-prog</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 สิรธีร์ โสมณวัฒน์</div></footer>
 </body>
 </html>
