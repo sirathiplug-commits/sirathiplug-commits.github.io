@@ -2,7 +2,8 @@
 
 ## นายสิรธีร์ โสมณวัฒน์
 
-💻 Business Computer Student  
+💻 Business Computer Student, Year 4  
+📅 พร้อมฝึกงาน 5 เมษายน – 5 มิถุนายน 2570  
 🎓 Faculty of Accountancy and Management  
 🏫 Mahasarakham University (MSU)
 
@@ -44,7 +45,7 @@
 
 ดูทั้งหมดได้ที่ https://sirathiplug-commits.github.io
 
-- 🎓 [เว็บรับสมัครนิสิต MBS](https://mbs2.msu.ac.th/mbs_admission/)
+- 🎓 [เว็บรับสมัครนิสิต MBS](https://mbs2.msu.ac.th/mbs_admission/) (ทำร่วมกับอนพัช จันทร์จำนงค์)
 - 🛠 ระบบแจ้งซ่อมผ่าน LINE OA (ทำร่วมกับอนพัช จันทร์จำนงค์)
 - 🪑 [JatToe](https://jattoe.com) เว็บออกแบบโต๊ะคอมและห้องแบบ 3D (ทำร่วมกับอนพัช จันทร์จำนงค์)
 
