@@ -3,7 +3,7 @@
 ## นายสิรธีร์ โสมณวัฒน์
 
 💻 Business Computer Student, Year 4  
-📅 พร้อมฝึกงาน 5 เมษายน – 5 มิถุนายน 2570  
+📅 พร้อมฝึกงาน 2 เดือน เริ่ม 5 เมษายน 2570  
 🎓 Faculty of Accountancy and Management  
 🏫 Mahasarakham University (MSU)
 
