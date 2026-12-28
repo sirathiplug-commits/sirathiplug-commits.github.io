@@ -52,6 +52,11 @@ nav a{padding-block:10px}
 .btn.main{background:var(--blue);color:#fff}
 .btn.main:hover{background:var(--blue-dark)}
 
+.exp{padding-top:0}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;margin-top:24px}
+.jobs article{border-top:1px solid var(--line);padding-top:16px}
+.jobs p{margin-top:4px}
+
 .skills{background:var(--surface);border-block:1px solid var(--line)}
 .skill{display:grid;grid-template-columns:1fr 1.5fr;gap:24px clamp(24px,5vw,64px);align-items:center;padding-block:40px;border-bottom:1px solid var(--line)}
 .skill:last-child{border:0;padding-bottom:0}
@@ -87,7 +92,7 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
 @media (max-width:960px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){
   .hero{padding-top:28px}
-  .hero .wrap,.skill,.lead-works,.grid,.end .wrap{grid-template-columns:1fr}
+  .hero .wrap,.skill,.jobs,.lead-works,.grid,.end .wrap{grid-template-columns:1fr}
   .photo{width:200px}
   .hero .float{width:44px;height:44px;border-radius:10px}
   .f1{left:auto;right:-24px}.f2{right:-60px}.f3{left:auto;right:-26px}.f4{right:-76px;bottom:4%}
@@ -122,6 +127,7 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
   <div class="wrap">
     <a class="name" href="#top">สิรธีร์ โสมณวัฒน์</a>
     <nav aria-label="เมนูหลัก">
+      <a href="#experience">ฝึกงาน</a>
       <a href="#skills">ทักษะ</a>
       <a href="#works">ผลงาน</a>
       <a href="#events">กิจกรรม</a>
@@ -146,6 +152,22 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
     </div>
     <div class="photo"><img src="images/cover.jpg" width="720" height="855" alt="สิรธีร์ โสมณวัฒน์ ถ่ายรูปผ่านกระจก ใส่ชุดนักศึกษา เนกไทสีเทา และเสื้อกันหนาวสีครีมคลุมไหล่">
       <img class="float f1" src="https://skillicons.dev/icons?i=react" width="60" height="60" alt=""><img class="float f2" src="https://skillicons.dev/icons?i=php" width="60" height="60" alt=""><img class="float f3" src="https://skillicons.dev/icons?i=mysql" width="60" height="60" alt=""><img class="float f4" src="https://skillicons.dev/icons?i=ts" width="60" height="60" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <div class="wrap">
+    <h2>ประสบการณ์ฝึกงาน</h2>
+    <div class="jobs">
+      <article>
+        <h3>วิทยาลัยเทคนิคยโสธร</h3>
+        <p>IT Support ห้องศูนย์ข้อมูล</p>
+      </article>
+      <article>
+        <h3>สหกรณ์จังหวัดยโสธร</h3>
+        <p>นักศึกษาฝึกงาน</p>
+      </article>
     </div>
   </div>
 </section>
